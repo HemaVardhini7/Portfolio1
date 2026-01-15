@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="css/bootstrap.min.css"> -->
+    <!-- <script src="js/bootstrap.bundle.min.js"></script> -->
+</head>
+<body>
+    <nav>
+        <div class="logo">Portfolio</div>
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <input type="checkbox" id="menu-toggle">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="header">
+        <h1>Hello I'm Hema</h1>
+        <p>Aspiring Programmer | Designer | Developer</p>
+    </header>
+    
+
+    <section id="about">
+        <div>
+            <h2>About Me</h2>
+            <p>
+                I am a passionate web developer who loves creating clean, modern, and user-friendly designs.
+                With a strong foundation in HTML, CSS, and programming, I strive to build projects that solve problems
+                and deliver great user experiences.
+            </p>
+        </div>
+            <img src="images/butterfly.jpg" alt="Profile Picture">
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h2>UI/UX</h2>
+                <p>Designing intuitive interfaces.</p>
+                <br><img src="images/ux-ui.webp" alt="Profile Picture">
+            </div>
+            <div class="card">
+                <h2>Web Devlopment</h2>
+                <p>Modern responsive websites.</p>
+                <br><img src="images/web-development.webp" alt="Profile Picture">
+            </div>
+            <div class="card">
+                <h2>Programming Language</h2>
+                <p>Java, Python, C Language, Php...</p>
+                <br><img src="images/programing.jpg" alt="Profile Picture">
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h2>YouTube Clone</h2>
+                <p>YouTube-Inspired Web App.</p>
+                <br><a href="practice/index.html" ><img src="images/youtube.png" alt="Profile Picture"></a>
+            </div>
+            <div class="card">
+                <h2>Calculator</h2>
+                <p>Simple Arithmetic Calculator.</p>
+                <br><a href="../python/calculator.py"><img src="images/calculator.png" alt="Profile Picture"></a>
+            </div>
+            <div class="card">
+                <h2>Tic-Tac-Toe</h2>
+                <p>Classic Tic-Tac-Toe Game.</p>
+                <br><a href="../javaScript/tic-tac-toe/index.html" ><img src="images/tic-tac-toe.jpg" alt="Profile Picture"></a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 MyPortfolio. By Hema.</p>
+    </footer>
+
+</body>
+</html>
+
+
